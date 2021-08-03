@@ -1,1 +1,1 @@
-听说@SSmJaE喜欢吃农家小炒肉
+听说@SSmJaE喜欢吃农家小炒肉，所以机器人名为ppeperbot~
