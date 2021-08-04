@@ -29,4 +29,8 @@ class WhateverNameYouWant:
                 Text("没人"),
                 Face(150)
             )
+
+#启动
+if __name__ == "__main__":
+    run(debug=True, port=14323)
 ```
