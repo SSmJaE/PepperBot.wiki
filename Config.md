@@ -9,9 +9,9 @@
 
 3.选择1和4,即开启HTTP和反向ws
 
-4.打开yml配置文件,HTTP端口默认5700不变,配置ws端口和pepperbot端口一致
+4.打开yml配置文件,HTTP端口默认5700不变
 
-5.修改yml文件
+5.修改yml文件,配置ws端口和pepperbot端口一致
 ```bash
 - ws-reverse:
     # 反向WS Universal 地址
