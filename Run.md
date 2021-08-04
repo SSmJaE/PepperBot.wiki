@@ -1,14 +1,10 @@
-## 安装
-命令行运行pip install pepperbot安装~
-
-## 使用
-引入相关库
+## 引入相关库
 ```py
 from pepperbot.main import *
 from pepperbot.models.sender import Sender
 ```
 
-代码编写
+## 代码编写
 ```py
 # 注册群事件
 @register(groupId=819441084)
