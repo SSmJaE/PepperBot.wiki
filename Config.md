@@ -4,9 +4,13 @@
 
 ## 配置go-cqhttp
 1.访问[官方文档](https://docs.go-cqhttp.org/guide/quick_start.html)下载对应版本
+
 2.命令行运行go-cqhttp可执行文件
+
 3.选择1和4,即开启HTTP和反向ws
+
 4.打开yml配置文件,HTTP端口默认5700不变,配置ws端口和pepperbot端口一致
+
 5.修改yml文件
 ```bash
 - ws-reverse:
@@ -14,7 +18,7 @@
     # 注意 设置了此项地址后下面两项将会被忽略
     universal: ws://127.0.0.1:14323/cqhttp/ws
 ```
-6.运行
+6.再次运行
 
 ## 安装pepperbot
 ```py
